@@ -1,16 +1,20 @@
-# dank_log
+# DankLog
 
-A new Flutter project.
+A simplistic workout tracker built out of curiosity and eagerness to improve my cross-platform mobile development skills.
 
-## Getting Started
+## Features
+- Workouts
+    - Track exercises, sets, reps and weights
+    - Finish a workout to save it to the local database
+- Add your own exercises to the local database
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Planned Features
+- Preview of workout templates before starting a template workout
+- Progress visualization for each exercise
+- Template Workouts *(Kind of already exists, but you can only save unfinished workouts as template workouts)*
+    - Save finished workouts as template workouts
+    - Create template workouts without starting a new workout
+- Delete finished (saved) workouts from the database
+- Animations
+- Improved color scheme
+- Improved design
